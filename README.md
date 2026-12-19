@@ -7,9 +7,9 @@ A beginner-friendly Excel project that practises core formulas on three small da
 ## 🎥 Video Explanation
 
 
-<!-- After you upload the video, replace the line above with:
+
 [▶️ Watch the project explanation](https://drive.google.com/file/d/13npkOhSgFEj8ZU-orf79ng9vJXohqHim/view?usp=sharing)
--->
+
 
 ---
 
